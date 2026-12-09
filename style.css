@@ -1,0 +1,110 @@
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial;
+
+}
+
+header {
+    background-color: #151515;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00aaff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    transition: 0.3;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #00aaff;
+    transform: translateY(-10px);
+
+}
+
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    color: white;
+}
+
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+
+}
+
+.hello {
+    width: 50%;
+}
+
+#home img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00aaff;
+}
+
+#home h3 {
+    color: #00aaff;
+}
+
+.btn {
+    background-color: #00aaff;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.box {
+    background-color: #151515;
+    border: 2px solid #00aaff;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+
+}
+
+.box h2 {
+    color: #00aaff;
+}
+
+#skills,
+#hobbies {
+    display: inline-block;
+    width: 35%;
+    padding: 80px;
+}
+
+#skills img,
+#hobbies img {
+    width: 180px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 10px;
+    border-radius: 10px;
+    border: #00aaff solid;
+}
