@@ -59,13 +59,31 @@ p {
     width: 50%;
 }
 
+
 #home img {
+    animation: hear 3s ease-in-out infinite;
     width: 300px;
     height: 300px;
     border-radius: 50%;
     object-fit: cover;
     border: 3px solid #00aaff;
+
 }
+
+@keyframes hear {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
 
 #home h3 {
     color: #00aaff;
@@ -102,9 +120,138 @@ p {
 #hobbies img {
     width: 180px;
     height: 120px;
-    object-fit: contain;
+    object-fit: cover;
     display: block;
     margin: 10px;
     border-radius: 10px;
     border: #00aaff solid;
+    transition: 0.3s;
+}
+
+#skills img:hover,
+#hobbies img:hover {
+    transform: scale(1.15);
+}
+
+#interests,
+#goals {
+    padding: 60px;
+}
+
+#interests h2,
+#goals h2 {
+    text-align: center;
+}
+
+
+#interests .box,
+#goals .box,
+#projects .box,
+#achievements .box {
+    margin: 20px 0;
+    text-align: center;
+    transition: 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#interests h3,
+#goals h3 {
+    color: #00aaff;
+}
+
+
+#interests .box:hover,
+#goals .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+#interests img,
+#goals img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto 35px;
+    transition: 0.3s;
+    border-radius: 10%;
+    border: #00aaff solid;
+}
+
+#interests img:hover,
+#goals img:hover {
+    transform: scale(1.15);
+}
+
+#projects,
+#achievements {
+    padding: 60px;
+}
+
+#projects h2,
+#achievements h2 {
+    text-align: center;
+}
+
+
+#projects h3,
+#achievements h3 {
+    color: #00aaff;
+}
+
+#projects img,
+#achievements img {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto 35px;
+    transition: 0.3s;
+    border: #00aaff solid;
+    border-radius: 10%;
+}
+
+#projects img:hover,
+#achievements img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    background-color: #151515;
+    padding: 40px 20px 20px;
+    text-align: center;
+    border-top: 2px solid #00aaff;
+}
+
+footer h2 {
+    color: white;
+    font-size: 28px;
+}
+
+footer span {
+    color: #00aaff;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 16px;
+}
+
+.footer-links,
+.footer-social {
+    margin: 25px;
+}
+
+.footer-links a,
+.footer-social a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #00aaff;
 }
